@@ -1,0 +1,11 @@
+experiment,model,spearman_main,spearman_experiment,spearman_diff,diff_ci_low,diff_ci_high,precision_main,precision_experiment,precision_diff_ci,trees
+Proxy experiment: proxy-history scores (_px) instead of real-only scores,LightGBM,0.509,0.509,0.001,-0.009,0.011,0.34,0.36,"[-0.06, 0.06]","[484, 408, 519, 531, 145]"
+Proxy experiment: proxy-history scores (_px) instead of real-only scores,Ridge,0.503,0.505,0.002,-0.003,0.007,0.28,0.28,"[-0.02, 0.02]",
+Training window 2000+ instead of 1990+,LightGBM,0.509,0.49,-0.019,-0.038,0.0,0.34,0.36,"[-0.10, 0.08]","[297, 375, 778, 728, 198]"
+Training window 2000+ instead of 1990+,Ridge,0.503,0.506,0.003,-0.009,0.013,0.28,0.32,"[-0.02, 0.08]",
+Training without revenue_unverified films,LightGBM,0.509,0.498,-0.01,-0.028,0.008,0.34,0.36,"[-0.08, 0.06]","[438, 760, 847, 470, 249]"
+Training without the 1 % most extreme targets,LightGBM,0.509,0.501,-0.008,-0.028,0.01,0.34,0.34,"[-0.10, 0.08]","[689, 959, 800, 339, 185]"
+Training labels before the BOM fixes (Step 15),LightGBM,0.509,0.496,-0.012,-0.03,0.006,0.34,0.32,"[-0.10, 0.04]","[346, 666, 563, 299, 118]"
+Training labels before the BOM fixes (Step 15),Ridge,0.503,0.498,-0.005,-0.016,0.003,0.28,0.3,"[-0.06, 0.02]",
+Sensitivity: + distributor_score (all test films),LightGBM,0.509,0.545,0.036,0.007,0.064,0.34,0.38,,
+Sensitivity: + distributor_score (test films with a distributor),LightGBM,0.474,0.507,0.033,0.001,0.065,0.3,0.34,,

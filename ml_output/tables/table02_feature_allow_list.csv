@@ -1,0 +1,51 @@
+feature,source,description
+log_budget,budget,Natural log of the production budget
+runtime,runtime,Running time (minutes)
+release_month,release_date,Month of release (1-12)
+is_sequel,is_sequel,1 if an earlier film of the same collection exists
+prior_parts_in_collection,prior_parts_in_collection,Number of earlier films in the same collection
+cast_star_score,Step 20,"Box-office history of the first 3 billed actors (earlier years only, shrunk)"
+writer_score,Step 20,"Box-office history of the credited writers (earlier years only, shrunk)"
+director_box_office_score,Step 20,"Box-office history of the first director (earlier years only, shrunk)"
+cast_roi_score,Step 21,"Past log ROI of the first 3 billed actors (earlier years only, shrunk)"
+writer_roi_score,Step 21,"Past log ROI of the credited writers (earlier years only, shrunk)"
+director_roi_score,Step 21,"Past log ROI of the first director (earlier years only, shrunk)"
+company_score,Step 22,Box-office history of the first 3 production companies
+company_roi_score,Step 22,Past log ROI of the first 3 production companies
+company_prior_films,Step 22,Largest number of earlier films among the production companies
+experienced_company,Step 22,1 if a production company has at least 10 earlier films
+major_studio,Step 22,1 if a major studio is among the producers
+us_production,Step 22,1 if the United States is a production country
+n_genres,genres,Number of listed genres
+n_countries,production_countries,Number of production countries
+n_languages,spoken_languages,Number of spoken languages
+n_companies,production_companies,Number of production companies
+genre_drama,genres,1 if 'Drama' is among the genres
+genre_comedy,genres,1 if 'Comedy' is among the genres
+genre_thriller,genres,1 if 'Thriller' is among the genres
+genre_action,genres,1 if 'Action' is among the genres
+genre_adventure,genres,1 if 'Adventure' is among the genres
+genre_romance,genres,1 if 'Romance' is among the genres
+genre_crime,genres,1 if 'Crime' is among the genres
+genre_family,genres,1 if 'Family' is among the genres
+genre_horror,genres,1 if 'Horror' is among the genres
+genre_fantasy,genres,1 if 'Fantasy' is among the genres
+genre_science_fiction,genres,1 if 'Science Fiction' is among the genres
+genre_mystery,genres,1 if 'Mystery' is among the genres
+genre_animation,genres,1 if 'Animation' is among the genres
+genre_history,genres,1 if 'History' is among the genres
+genre_war,genres,1 if 'War' is among the genres
+genre_music,genres,1 if 'Music' is among the genres
+genre_western,genres,1 if 'Western' is among the genres
+genre_documentary,genres,1 if 'Documentary' is among the genres
+lang_en,language_group,1 if the original language group is 'en'
+lang_fr,language_group,1 if the original language group is 'fr'
+lang_hi,language_group,1 if the original language group is 'hi'
+lang_es,language_group,1 if the original language group is 'es'
+lang_ru,language_group,1 if the original language group is 'ru'
+lang_ko,language_group,1 if the original language group is 'ko'
+lang_ja,language_group,1 if the original language group is 'ja'
+lang_zh,language_group,1 if the original language group is 'zh'
+lang_it,language_group,1 if the original language group is 'it'
+lang_de,language_group,1 if the original language group is 'de'
+lang_other,language_group,1 if the original language group is 'other'

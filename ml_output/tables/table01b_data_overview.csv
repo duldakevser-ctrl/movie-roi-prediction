@@ -1,0 +1,5 @@
+set,target_films,median_log_roi
+train (1990-2023),5791,0.613
+tuning years 2014-2018,1139,0.794
+test years 2019-2023,568,0.465
+validation (Oct 2023 - Dec 2025),454,0.362

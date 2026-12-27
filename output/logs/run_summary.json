@@ -1,0 +1,196 @@
+{
+  "run_time": "2026-12-27 11:23",
+  "final": true,
+  "warnings": [],
+  "parameters": {
+    "MIN_VOTE_COUNT": 52,
+    "MIN_RUNTIME": 40,
+    "TARGET_FIRST_YEAR": 1990,
+    "MIN_BUDGET_TARGET": 100000,
+    "SOURCE_AGREEMENT": 0.25,
+    "BOM_MATCH_TOL": 0.1,
+    "SCOPE_ERROR_TOL": 0.02,
+    "NON_THEATRICAL_RATIO": 0.01,
+    "STREAMING_DECISION": "exclude_from_target",
+    "EXTREME_RATIO": 50,
+    "SHRINK": 5
+  },
+  "train": {
+    "rows": 24657,
+    "target_films": 5791,
+    "target_years": [
+      1990,
+      2023
+    ],
+    "sinema_disi": 435,
+    "streaming_candidates": 296,
+    "budget_is_proxy": 14706,
+    "revenue_is_proxy": 14074,
+    "revenue_fixed": 500,
+    "revenue_unverified": 495,
+    "needs_manual_check": 700,
+    "revenue_check_label": {
+      "out_of_scope": 18519,
+      "match": 4895,
+      "other_mismatch": 362,
+      "scope_error": 247,
+      "match_release_diff": 225,
+      "manual_fix": 106,
+      "manual_keep": 90,
+      "manual_blank": 80,
+      "bom_incomplete": 71,
+      "no_bom_record": 58,
+      "scope_error_manual": 4
+    },
+    "target_exclusion_reason": {
+      "budget_missing_or_proxy": 14706,
+      "ELIGIBLE": 5791,
+      "revenue_missing_or_proxy": 2403,
+      "outside_1990_2023": 1406,
+      "sinema_disi": 177,
+      "held:unverified_round_revenue": 98,
+      "budget_below_100k": 76
+    },
+    "median_log_roi": 0.6125683946983604
+  },
+  "validation": {
+    "rows": 518,
+    "target_films": 454,
+    "target_years": [
+      2023,
+      2025
+    ],
+    "sinema_disi": 31,
+    "streaming_candidates": 81,
+    "budget_is_proxy": 12,
+    "revenue_is_proxy": 12,
+    "revenue_fixed": 17,
+    "revenue_unverified": 113,
+    "needs_manual_check": 113,
+    "revenue_check_label": {
+      "match": 382,
+      "other_mismatch": 106,
+      "out_of_scope": 16,
+      "no_bom_record": 6,
+      "match_release_diff": 4,
+      "scope_error": 3,
+      "bom_incomplete": 1
+    },
+    "target_exclusion_reason": {
+      "ELIGIBLE": 454,
+      "sinema_disi": 31,
+      "held:unverified_round_revenue": 17,
+      "budget_missing_or_proxy": 12,
+      "revenue_missing_or_proxy": 4
+    },
+    "median_log_roi": 0.36225460580789604
+  },
+  "changes_by_step": [
+    {
+      "step": "Step 10",
+      "action": "fix",
+      "n": 2761
+    },
+    {
+      "step": "Step 12",
+      "action": "fill",
+      "n": 147
+    },
+    {
+      "step": "Step 15",
+      "action": "blank",
+      "n": 80
+    },
+    {
+      "step": "Step 15",
+      "action": "fix",
+      "n": 356
+    },
+    {
+      "step": "Step 15",
+      "action": "hold",
+      "n": 116
+    },
+    {
+      "step": "Step 17",
+      "action": "flag",
+      "n": 296
+    },
+    {
+      "step": "Step 18",
+      "action": "flag",
+      "n": 170
+    },
+    {
+      "step": "Step 4",
+      "action": "remove",
+      "n": 242
+    },
+    {
+      "step": "Step 5",
+      "action": "fill",
+      "n": 14
+    },
+    {
+      "step": "Step 5",
+      "action": "remove",
+      "n": 634
+    },
+    {
+      "step": "Step 7",
+      "action": "blank",
+      "n": 20
+    },
+    {
+      "step": "Step 8",
+      "action": "blank",
+      "n": 33
+    },
+    {
+      "step": "Step 8",
+      "action": "fix",
+      "n": 18
+    },
+    {
+      "step": "Step 9",
+      "action": "blank",
+      "n": 116
+    },
+    {
+      "step": "Step 9",
+      "action": "fix",
+      "n": 4
+    }
+  ],
+  "manual_lists": {
+    "source_rejected": 204,
+    "human_check_30": 30,
+    "bom_mismatch": 472,
+    "second_source_needed": 509,
+    "bom_fix_check_30": 30,
+    "band_1_5pct": 42
+  },
+  "checks": {
+    "same columns, same order": true,
+    "ids unique and no overlap": true,
+    "train: target only from real values": true,
+    "train: target only budget >= 100K and no hold": true,
+    "train: log_roi == log(revenue/budget)": true,
+    "train: vote_count >= 52": true,
+    "train: budget_is_proxy <=> budget empty": true,
+    "train: revenue_fixed rows keep the old value": true,
+    "train: empty revenue_for_model only for sinema_disi": true,
+    "train: no target film with an unverified round revenue": true,
+    "validation: target only from real values": true,
+    "validation: target only budget >= 100K and no hold": true,
+    "validation: log_roi == log(revenue/budget)": true,
+    "validation: vote_count >= 52": true,
+    "validation: budget_is_proxy <=> budget empty": true,
+    "validation: revenue_fixed rows keep the old value": true,
+    "validation: empty revenue_for_model only for sinema_disi": true,
+    "validation: no target film with an unverified round revenue": true,
+    "train: release years <= 2023": true,
+    "validation: release dates in window": true,
+    "validation scores use training history only": true
+  }
+}

@@ -1,0 +1,3 @@
+distributor,films,mean_log_roi,share_english
+no distributor,530,-0.058,0.272
+has distributor,5261,0.494,0.91

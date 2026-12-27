@@ -1,0 +1,12 @@
+# Tested on 27 December 2026 with Python 3.13, numpy 2.5.5, pandas 3.1.2, scikit-learn 1.10.0, scipy 1.18.1,
+# xgboost 3.4.1, lightgbm 4.7.0 and matplotlib 3.11.2.
+# xgboost is pinned because other versions change the XGBoost rows of Table III in the third decimal.
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.6
+scipy>=1.14
+xgboost==3.4.1
+lightgbm>=4.5
+matplotlib>=3.9
+jupyter
+# Group4_masterdataset.ipynb was run in Google Colab and also needs kagglehub and seaborn.

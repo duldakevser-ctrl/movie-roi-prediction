@@ -1,0 +1,116 @@
+{
+  "run_time": "2026-12-27 11:26",
+  "final": true,
+  "final_model": "LightGBM",
+  "trees": {
+    "xgb": 464,
+    "lgbm": 522
+  },
+  "rolling_2019_2023": {
+    "Budget rule": {
+      "spearman": -0.03,
+      "precision_at_10": 0.16,
+      "excess_log_roi_top10": 0.1205,
+      "mae": NaN
+    },
+    "Ridge": {
+      "spearman": 0.5034,
+      "precision_at_10": 0.28,
+      "excess_log_roi_top10": 0.8546,
+      "mae": 0.8738
+    },
+    "LightGBM": {
+      "spearman": 0.5085,
+      "precision_at_10": 0.34,
+      "excess_log_roi_top10": 1.1017,
+      "mae": 0.8605
+    },
+    "XGBoost": {
+      "spearman": 0.5003,
+      "precision_at_10": 0.28,
+      "excess_log_roi_top10": 1.0208,
+      "mae": 0.8681
+    },
+    "Historical median": {
+      "spearman": NaN,
+      "precision_at_10": NaN,
+      "excess_log_roi_top10": NaN,
+      "mae": 1.0187
+    }
+  },
+  "validation": {
+    "Budget rule": {
+      "spearman": -0.037,
+      "precision_at_10": 0.2667,
+      "excess_log_roi_top10": 0.7,
+      "mae": NaN
+    },
+    "Ridge": {
+      "spearman": 0.5015,
+      "precision_at_10": 0.4333,
+      "excess_log_roi_top10": 1.5963,
+      "mae": 0.9768
+    },
+    "LightGBM": {
+      "spearman": 0.4798,
+      "precision_at_10": 0.4,
+      "excess_log_roi_top10": 1.4648,
+      "mae": 0.9936
+    },
+    "XGBoost": {
+      "spearman": 0.492,
+      "precision_at_10": 0.4667,
+      "excess_log_roi_top10": 1.5628,
+      "mae": 0.9923
+    },
+    "Historical median": {
+      "spearman": NaN,
+      "precision_at_10": NaN,
+      "excess_log_roi_top10": NaN,
+      "mae": 1.1619
+    }
+  },
+  "checks": {
+    "dataset run is final (run_summary final = true, no NOT FINAL)": true,
+    "both model files have the same 69 columns in the same order": true,
+    "train: log_roi == log(revenue / budget)": true,
+    "train: no proxy budget or revenue in the target": true,
+    "train: no sinema_disi film in the target": true,
+    "train: budget >= 100,000 $": true,
+    "train: vote_count >= 52 (scope)": true,
+    "train: ids unique": true,
+    "validation: log_roi == log(revenue / budget)": true,
+    "validation: no proxy budget or revenue in the target": true,
+    "validation: no sinema_disi film in the target": true,
+    "validation: budget >= 100,000 $": true,
+    "validation: vote_count >= 52 (scope)": true,
+    "validation: ids unique": true,
+    "train: target years 1990-2023": true,
+    "no film in both sets": true,
+    "feature allow-list and banned list do not overlap": true,
+    "every feature exists, is numeric and has no missing value": true,
+    "no allow-list feature with |Spearman| >= 0.4 against log_roi": true,
+    "SHAP contributions add up to the prediction (2019 model)": true,
+    "no single feature carries more than 40 % of the SHAP importance (2019 model)": true,
+    "shuffled-target models stay far below the real model (mean < 0.15, max < 0.25)": true,
+    "chosen settings are within one standard error of the best tuning cell": true,
+    "XGBoost tree counts within [50, cap) in every test fold": true,
+    "LightGBM tree counts within [50, cap) in every test fold": true,
+    "SHAP contributions add up to the prediction (final model, validation films)": true,
+    "re-running the 2019 XGBoost fold gives identical predictions": true,
+    "test year never entered training or early stopping (fold guard)": true,
+    "validation films used once, after model selection": true,
+    "main results are finite": true
+  },
+  "ranking_2026": false,
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.18.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "matplotlib": "3.11.2"
+  }
+}

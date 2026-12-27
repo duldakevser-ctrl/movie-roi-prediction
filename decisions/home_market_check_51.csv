@@ -1,0 +1,52 @@
+dataset,id,imdb_id,title,release_year,decision,source,bom_url,note
+train,1902,tt0125659,Open Your Eyes,1997,blank,BOM + Wikipedia,https://www.boxofficemojo.com/title/tt0125659/,BOM'da İspanya yok (sadece ABD). Wikipedia dünya ve İspanya rakamı veriyor; USD dünya rakamı tek kaynakta.
+train,4552,tt0365376,A Tale of Two Sisters,2003,blank,BOM + Wikipedia,https://www.boxofficemojo.com/title/tt0365376/,BOM'da Güney Kore yalnızca 2021 yeniden gösterimi; orijinal Kore vizyonu yok.
+train,902,tt0112682,The City of Lost Children,1995,blank,BOM + Wikipedia,https://www.boxofficemojo.com/title/tt0112682/,BOM'da Fransa yok. Wikipedia Fransa ve dünya rakamı veriyor; tek kaynak.
+train,9696,tt0296042,Ichi the Killer,2001,blank,BOM + Wikipedia,https://www.boxofficemojo.com/title/tt0296042/,BOM'da Japonya yok; Wikipedia'da hasılat rakamı yok.
+train,266285,tt2720680,The Salvation,2014,keep,BOM,https://www.boxofficemojo.com/title/tt2720680/,BOM dünya = bizdeki; Danimarka dahil.
+validation,1109086,tt27425164,War 2,2025,blank,BOM + Wikipedia,https://www.boxofficemojo.com/title/tt27425164/,BOM'da Hindistan yok (ABD + birkaç pazar). Wikipedia yalnızca tahmini aralık veriyor; tek kaynak.
+train,454527,tt6823148,Benedetta,2021,replace,BOM + Wikipedia,https://www.boxofficemojo.com/title/tt6823148/,Bizdeki rakam yalnızca Fransa. BOM dünya (Fransa dahil) ve Wikipedia dünya uyuşuyor.
+train,1951,tt0342735,Manderlay,2005,blank,BOM + Wikipedia,https://www.boxofficemojo.com/title/tt0342735/,BOM'da Danimarka yok; Wikipedia aynı BOM rakamını veriyor (12 ülke).
+train,11847,tt0271946,The Accidental Spy,2001,blank,BOM + Wikipedia,https://www.boxofficemojo.com/title/tt0271946/,BOM'da Hong Kong yok. Wikipedia yalnız yerel para (HK$).
+train,517302,tt12519030,Hatching,2022,blank,BOM + Wikipedia,https://www.boxofficemojo.com/title/tt12519030/,BOM'da Finlandiya yok. Wikipedia rakamının kapsamı belirsiz.
+train,9389,tt0386741,Renaissance,2006,keep,BOM + Wikipedia,https://www.boxofficemojo.com/title/tt0386741/,"BOM'da Fransa var; dünya = bizdeki, Wikipedia aynı."
+train,6935,tt0267129,Yamakasi,2001,blank,BOM + Wikipedia,https://www.boxofficemojo.com/title/tt0267129/,BOM'da Fransa yok. Wikipedia dünya rakamı veriyor; tek kaynak.
+validation,988402,tt24216998,Humanist Vampire Seeking Consenting Suicidal Person,2023,blank,BOM + Wikipedia,https://www.boxofficemojo.com/title/tt24216998/,BOM'da Kanada/Quebec ayrı yok; Wikipedia aynı BOM rakamını veriyor.
+validation,914206,tt14407336,The Beast,2024,blank,BOM + Wikipedia,https://www.boxofficemojo.com/title/tt14407336/,"BOM'da Fransa yok. Wikipedia rakamının kapsamı belirsiz; Fransa için yalnızca seyirci sayısı var, para rakamı yok."
+train,375742,tt5278832,The Lure,2015,blank,BOM + Wikipedia,https://www.boxofficemojo.com/title/tt5278832/,"BOM'da Polonya yok. Wikipedia Polonya için yalnızca seyirci sayısı veriyor, para rakamı yok."
+train,574321,tt10409498,Only the Animals,2019,keep,BOM,https://www.boxofficemojo.com/title/tt10409498/,BOM'da Fransa var; dünya bizdekine yakın.
+train,348672,tt6817944,About Endlessness,2019,blank,BOM + Wikipedia,https://www.boxofficemojo.com/title/tt6817944/,BOM'da İsveç yok.
+train,477428,tt1667354,The Painted Bird,2019,keep,BOM + Wikipedia,https://www.boxofficemojo.com/title/tt1667354/,BOM'da ve Wikipedia'da Çekya var.
+train,204436,tt1181840,Jack and the Cuckoo-Clock Heart,2014,keep,BOM + Wikipedia,https://www.boxofficemojo.com/title/tt1181840/,BOM'da Fransa var; dünya ve Wikipedia rakamı da var.
+train,24488,tt0284034,Demonlover,2002,keep,BOM,https://www.boxofficemojo.com/title/tt0284034/,BOM'da Fransa var; dünya = bizdeki.
+train,76349,tt1772230,1911,2011,blank,BOM,https://www.boxofficemojo.com/title/tt1772230/,BOM'da Çin yok (Japonya ve diğer Asya pazarları var).
+train,416186,tt5687334,Godard Mon Amour,2017,keep,BOM,https://www.boxofficemojo.com/title/tt5687334/,BOM'da Fransa var; dünya = bizdeki.
+validation,1020896,tt2118648,Handling the Undead,2024,replace,BOM + Wikipedia,https://www.boxofficemojo.com/title/tt2118648/,Bizdeki rakam eksik. BOM dünya (Norveç dahil) ve Wikipedia ±%25 içinde; büyüğü alındı.
+train,371865,tt4726636,Slack Bay,2016,keep,BOM,https://www.boxofficemojo.com/title/tt4726636/,BOM'da Fransa var; dünya = bizdeki.
+train,13317,tt0454065,The Aerial,2007,keep,BOM,https://www.boxofficemojo.com/title/tt0454065/,BOM'da Arjantin var; dünya = bizdeki.
+train,54524,tt1339161,The Robber,2010,keep,BOM,https://www.boxofficemojo.com/title/tt1339161/,Bizdeki ≈ BOM ABD + Avusturya; ana pazar dahil.
+validation,1029880,tt6318608,Nightwatch: Demons Are Forever,2023,blank,BOM,https://www.boxofficemojo.com/title/tt6318608/,"BOM'da Danimarka yok (Macaristan, İspanya, Norveç, İzlanda)."
+train,47904,tt1229381,Outside the Law,2010,keep,BOM,https://www.boxofficemojo.com/title/tt1229381/,BOM'da Fransa var; dünya = bizdeki.
+validation,965890,tt23790924,Vincent Must Die,2023,keep,BOM,https://www.boxofficemojo.com/title/tt23790924/,BOM'da Fransa var; dünya rakamı da var.
+validation,1127674,tt27766538,The Forbidden City,2025,keep,BOM,https://www.boxofficemojo.com/title/tt27766538/,"BOM'da İtalya var (bizdekinden fazla, tek kaynak); ana pazar dahil."
+train,453354,tt6194530,Ava,2017,keep,BOM,https://www.boxofficemojo.com/title/tt6194530/,BOM'da Fransa var.
+train,334924,tt4515684,The Treasure,2015,blank,BOM,https://www.boxofficemojo.com/title/tt4515684/,BOM'da Romanya yok.
+train,129850,tt2106741,The Bullet Vanishes,2012,blank,BOM,https://www.boxofficemojo.com/title/tt2106741/,BOM'da Çin anakarası yok (Hong Kong var).
+train,401252,tt2411144,The Queen of Spain,2016,keep,BOM,https://www.boxofficemojo.com/title/tt2411144/,BOM'da İspanya var; dünya = bizdeki.
+validation,1154215,tt28336131,Elyas,2024,keep,BOM,https://www.boxofficemojo.com/title/tt28336131/,BOM'da Fransa var; dünya = bizdeki.
+train,611408,tt10537660,Do You Do You Saint-Tropez,2021,keep,BOM,https://www.boxofficemojo.com/title/tt10537660/,BOM'da Fransa var; dünya rakamı da var.
+validation,1092936,tt33382323,The Holy Boy,2025,keep,BOM,https://www.boxofficemojo.com/title/tt33382323/,Doğru BOM sayfası (tt33382323): İtalya ≈ bizdeki. Verideki bom_url yanlış filme gidiyor (tt23411728).
+train,216457,tt2511670,Jealousy,2013,blank,BOM,https://www.boxofficemojo.com/title/tt2511670/,BOM'da Fransa yok (sadece ABD).
+validation,843843,tt14904622,Suddenly,2023,keep,BOM,https://www.boxofficemojo.com/title/tt14904622/,BOM'da Fransa var; dünya rakamı da var.
+train,836202,tt14622802,Brother and Sister,2022,keep,BOM,https://www.boxofficemojo.com/title/tt14622802/,BOM'da Fransa var; dünya rakamı da var.
+train,618326,tt7858472,Sisters in Arms,2019,blank,BOM + Wikipedia,https://www.boxofficemojo.com/title/tt7858472/,"BOM sayfası açılamadı; veri cache'inde yalnız uluslararası toplam var, Fransa'nın dahil olduğu doğrulanamadı. Wikipedia'da rakam yok."
+train,497835,tt6458228,Sin,2019,keep,BOM,https://www.boxofficemojo.com/title/tt6458228/,BOM'da İtalya ve Rusya var; dünya = bizdeki.
+train,512954,tt8615732,Leaving Afghanistan,2019,keep,BOM,https://www.boxofficemojo.com/title/tt8615732/,BOM'da Rusya var.
+validation,995746,tt26342863,Rosalie,2024,replace,BOM + Wikipedia,https://www.boxofficemojo.com/title/tt26342863/,Bizdeki rakam eksik. BOM dünya (ilk vizyon Fransa) ve Wikipedia uyuşuyor.
+train,577028,tt11253526,The Ninth,2019,keep,BOM,https://www.boxofficemojo.com/title/tt11253526/,BOM'da Rusya var; dünya = bizdeki.
+validation,1192174,tt31702278,The Negotiator,2025,keep,BOM,https://www.boxofficemojo.com/title/tt31702278/,BOM'da İtalya var.
+validation,1013869,tt21824548,Finally Dawn,2024,keep,BOM,https://www.boxofficemojo.com/title/tt21824548/,BOM'da İtalya var; dünya rakamı da var.
+validation,1020822,tt27503400,Animale,2024,keep,BOM,https://www.boxofficemojo.com/title/tt27503400/,"BOM'da Fransa = bizdeki (Belçika yok, ana pazar Fransa dahil)."
+validation,1313003,tt32478708,Close to Me,2025,keep,BOM,https://www.boxofficemojo.com/title/tt32478708/,BOM'da İtalya var.
+validation,1018728,tt28080273,Latin for All,2024,keep,BOM,https://www.boxofficemojo.com/title/tt28080273/,BOM'da Fransa var.
+validation,1086357,tt17495990,Caracas,2024,keep,BOM,https://www.boxofficemojo.com/title/tt17495990/,BOM'da İtalya var.

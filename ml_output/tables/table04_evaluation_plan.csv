@@ -1,0 +1,11 @@
+item,value
+primary metric,mean within-year Spearman
+top-k metric,precision@10 (top 10 % of the year)
+other metrics,"excess log ROI of the top 10, winner rank, MAE"
+intervals,"stratified bootstrap, 2000 resamples, seed 42"
+tuning years,2014-2018
+test years,2019-2023 (one model per year)
+final held-out test,"validation films Oct 2023 - Dec 2025, used once"
+early stopping,"hold out the 3 years before the test year, cap 2000, patience 100"
+selection rule,highest Spearman; within 0.01: precision@10; then simpler model
+baselines,"lowest-budget rule, historical median, Ridge"

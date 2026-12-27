@@ -1,0 +1,56 @@
+column,group,spearman_with_log_roi
+numVotes,banned (post-release),0.502
+vote_count,banned (post-release),0.498
+popularity,banned (post-release),0.398
+vote_average,banned (post-release),0.337
+averageRating,banned (post-release),0.294
+company_roi_score,allow-list,0.273
+company_score,allow-list,0.22
+prior_parts_in_collection,allow-list,0.195
+is_sequel,allow-list,0.194
+writer_roi_score,allow-list,0.185
+writer_score,allow-list,0.163
+company_prior_films,allow-list,0.153
+director_roi_score,allow-list,0.147
+major_studio,allow-list,0.146
+cast_roi_score,allow-list,0.144
+experienced_company,allow-list,0.123
+director_box_office_score,allow-list,0.116
+n_countries,allow-list,-0.106
+genre_drama,allow-list,-0.105
+lang_fr,allow-list,-0.092
+runtime,allow-list,0.091
+lang_hi,allow-list,0.084
+genre_family,allow-list,0.067
+lang_ko,allow-list,0.066
+cast_star_score,allow-list,0.065
+genre_adventure,allow-list,0.061
+genre_comedy,allow-list,0.06
+genre_animation,allow-list,0.056
+genre_history,allow-list,-0.053
+lang_zh,allow-list,0.053
+genre_crime,allow-list,-0.05
+genre_western,allow-list,-0.049
+us_production,allow-list,0.043
+lang_it,allow-list,-0.041
+genre_horror,allow-list,0.041
+genre_documentary,allow-list,0.04
+n_languages,allow-list,0.039
+log_budget,allow-list,0.038
+lang_ja,allow-list,0.036
+genre_war,allow-list,-0.036
+genre_thriller,allow-list,-0.03
+release_month,allow-list,-0.029
+n_companies,allow-list,-0.027
+genre_romance,allow-list,0.023
+lang_en,allow-list,-0.021
+lang_other,allow-list,0.016
+genre_fantasy,allow-list,0.011
+genre_mystery,allow-list,-0.011
+genre_music,allow-list,-0.01
+lang_ru,allow-list,-0.009
+n_genres,allow-list,0.009
+lang_es,allow-list,0.004
+genre_science_fiction,allow-list,-0.004
+genre_action,allow-list,0.002
+lang_de,allow-list,-0.0

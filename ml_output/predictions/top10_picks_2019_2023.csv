@@ -1,0 +1,51 @@
+test_year,pred_rank,title,actual_rank,in_real_top10pct
+2019,1,My Mom Is a Character 3,3,1
+2019,2,Happy Death Day 2U,22,0
+2019,3,Black Christmas,70,0
+2019,4,Ma,11,1
+2019,5,The Secret Life of Pets 2,37,0
+2019,6,Annabelle Comes Home,18,1
+2019,7,Avengers: Endgame,16,1
+2019,8,Star Wars: The Rise of Skywalker,55,0
+2019,9,Spider-Man: Far From Home,23,0
+2019,10,Toy Story 4,30,0
+2020,1,Freaky,16,0
+2020,2,The Invisible Man,2,1
+2020,3,Fantasy Island,4,1
+2020,4,Baaghi 3,22,0
+2020,5,Peninsula,20,0
+2020,6,The Croods: A New Age,14,0
+2020,7,Emma.,19,0
+2020,8,One Second,3,1
+2020,9,Wonder Woman 1984,46,0
+2020,10,Brahms: The Boy II,25,0
+2021,1,The Conjuring: The Devil Made Me Do It,8,1
+2021,2,The Forever Purge,17,0
+2021,3,Spider-Man: No Way Home,2,1
+2021,4,Red Rocket,40,0
+2021,5,Don't Breathe 2,7,1
+2021,6,Sing 2,12,0
+2021,7,Escape Room: Tournament of Champions,16,0
+2021,8,The Suicide Squad,66,0
+2021,9,Malignant,69,0
+2021,10,Minari,5,1
+2022,1,Dashcam,84,0
+2022,2,Terrifier 2,1,1
+2022,3,Black Panther: Wakanda Forever,30,0
+2022,4,Jackass Forever,12,1
+2022,5,The Black Phone,8,1
+2022,6,Halloween Ends,22,0
+2022,7,M3GAN,4,1
+2022,8,Fantastic Beasts: The Secrets of Dumbledore,51,0
+2022,9,Thor: Love and Thunder,36,0
+2022,10,The Pirates: The Last Royal Treasure,88,0
+2023,1,Insidious: The Red Door,4,1
+2023,2,Saw X,7,1
+2023,3,The Nun II,12,0
+2023,4,Guardians of the Galaxy Vol. 3,20,0
+2023,5,Ant-Man and the Wasp: Quantumania,27,0
+2023,6,Indiana Jones and the Dial of Destiny,42,0
+2023,7,Mission: Impossible - Dead Reckoning Part One,33,0
+2023,8,Spider-Man: Across the Spider-Verse,10,0
+2023,9,John Wick: Chapter 4,14,0
+2023,10,Fast X,32,0

@@ -1,0 +1,52 @@
+check,id,title,release_year,column,action,source,reason
+first checks,565310,The Farewell,2019,budget,replace,The Numbers,production budget from The Numbers; worldwide gross matches the data
+first checks,21407,The Collector,2009,revenue,replace,The Numbers,worldwide gross from The Numbers; the data held a much larger number
+first checks,441889,Secret Superstar,2017,budget,blank,The Numbers,"budget mis-converted from rupees; revenue confirmed, only the budget is blanked"
+first checks,11427,Dead End,2003,revenue,blank,manual check,"the figure is DVD sales, theatrical gross not found; only the revenue is blanked"
+first checks,11658,Tae Guk Gi: The Brotherhood of War,2004,budget,replace,The Numbers,budget from The Numbers; the data held a much smaller number; hand-checked in B2
+first checks,17111,Shutter,2004,budget,blank,TMDB only,budget not confirmed by two independent sources; kept for scores only
+first checks,17111,Shutter,2004,revenue,replace,Box Office Mojo,worldwide gross; Thai gross matches Wikipedia
+first checks,11104,Chungking Express,1994,budget,blank,TMDB only,budget not confirmed by two independent sources; kept for scores only
+first checks,11104,Chungking Express,1994,revenue,replace,The Numbers,original-run gross; BOM total includes a later re-release
+"hand check, 18 Dec",8342,No Man's Land,2001,budget,blank,manual check (Çağatay),"budget field held BOM's US gross; the EUR budget has one source only, so blanked"
+"hand check, 18 Dec",8342,No Man's Land,2001,revenue,replace,Box Office Mojo,"worldwide gross, hand-checked; budget is blank, so used for scores only"
+"hand check, 18 Dec",11983,Proof of Life,2000,revenue,replace,Box Office Mojo + Wikipedia,"worldwide gross, BOM and Wikipedia agree; hand-checked"
+"hand check, 18 Dec",1023,Adam's Apples,2005,revenue,replace,Box Office Mojo + Wikipedia,"worldwide gross, BOM and Wikipedia agree; hand-checked"
+"hand check, 18 Dec",14072,Rab Ne Bana Di Jodi,2008,revenue,replace,Box Office Mojo + Wikipedia,BOM worldwide; the range in Wikipedia (INR) agrees within 25 %
+"hand check, 18 Dec",149509,Horns,2013,revenue,replace,Box Office Mojo,"worldwide gross, hand-checked; one source, budget is a proxy, so used for scores only"
+"hand check, 18 Dec",19672,Rock On!!,2008,budget,blank,manual check (Çağatay),budget not confirmed (Wikipedia gives a different range in INR); blanked so the B2 revenue cannot put it in the target
+"broken-record review, 20 Dec",58882,Snow Flower and the Secret Fan,2011,budget,replace,The Numbers + Wikipedia,data had BOM's US opening-weekend gross; The Numbers and Wikipedia agree on the budget
+"broken-record review, 20 Dec",83,Open Water,2003,budget,replace,The Numbers + Wikipedia,The Numbers and Wikipedia agree on the budget; the data held a smaller number
+"broken-record review, 20 Dec",151743,Lost in Thailand,2012,budget,blank,manual check (Çağatay),"the budget in the data is wrong; Wikipedia's figure is a single source and the revenue matches BOM, so the film would enter the target on one source; blanked"
+"broken-record review, 20 Dec",449927,Chasing the Dragon,2017,budget,blank,manual check (Çağatay),budget in yuan entered as dollars; a converted value would be an estimate; blanked
+"broken-record review, 20 Dec",449927,Chasing the Dragon,2017,revenue,replace,Box Office Mojo + The Numbers,data had the gross in local currency; BOM and The Numbers agree; larger value taken
+"broken-record review, 20 Dec",1228891,Pegasus 2,2024,budget,blank,manual check (Çağatay),"budget found in no source (The Numbers, Wikipedia, BOM); blanked"
+"broken-record review, 20 Dec",102780,Byzantium,2012,revenue,replace,Box Office Mojo,"data held the US gross; BOM worldwide includes the UK (home market); The Numbers lists only US + Turkey, so it is incomplete (same rule as a Step 15 scope error)"
+"broken-record review, 20 Dec",1278101,Big World,2024,budget,blank,manual check (Çağatay),"budget found in no source (The Numbers, Wikipedia, BOM); blanked"
+"outlier audit, 20 Dec",27324,Pulse,2001,budget,blank,manual check (Kevser),the figure is the budget of the 2006 US remake; no source for the Japanese original; blanked
+"outlier audit, 20 Dec",17082,The Sniper,2009,budget,blank,manual check (Kevser),the figure is most likely in HK$; blanked
+"outlier audit, 20 Dec",437583,November,2017,revenue,blank,manual check (Kevser),"revenue is the US gross only (1 screen); home market missing, single source; blanked"
+"outlier audit, 20 Dec",571655,Valhalla,2019,revenue,blank,manual check (Kevser),"revenue is Russia/CIS only; home market missing, single source; blanked"
+"outlier audit, 20 Dec",23827,Paranormal Activity,2007,budget,replace,Box Office Mojo + Wikipedia,"BOM and Wikipedia agree on the budget; the figure in the data is not a source figure (team decision, 20 Dec)"
+"home-market check, 20 Dec",1902,Open Your Eyes,1997,revenue,blank,Box Office Mojo + Wikipedia,home market (Spain) missing in BOM; only Wikipedia gives a worldwide figure
+"home-market check, 20 Dec",4552,A Tale of Two Sisters,2003,revenue,blank,Box Office Mojo + Wikipedia,home market (South Korea original run) missing in BOM; no second source
+"home-market check, 20 Dec",902,The City of Lost Children,1995,revenue,blank,Box Office Mojo + Wikipedia,home market (France) missing in BOM; only Wikipedia gives a worldwide figure
+"home-market check, 20 Dec",9696,Ichi the Killer,2001,revenue,blank,Box Office Mojo + Wikipedia,home market (Japan) missing in BOM; no other source
+"home-market check, 20 Dec",1109086,War 2,2025,revenue,blank,Box Office Mojo + Wikipedia,home market (India) missing in BOM; only Wikipedia gives a worldwide estimate (a range in INR)
+"home-market check, 20 Dec",454527,Benedetta,2021,revenue,replace,Box Office Mojo + Wikipedia,"data held the France gross only; BOM worldwide includes France, Wikipedia agrees"
+"home-market check, 20 Dec",1951,Manderlay,2005,revenue,blank,Box Office Mojo + Wikipedia,home market (Denmark) missing in BOM; Wikipedia repeats the BOM total
+"home-market check, 20 Dec",11847,The Accidental Spy,2001,revenue,blank,Box Office Mojo + Wikipedia,home market (Hong Kong) missing in BOM; Wikipedia gives a figure in HK$ only (local currency)
+"home-market check, 20 Dec",517302,Hatching,2022,revenue,blank,Box Office Mojo + Wikipedia,home market (Finland) missing in BOM; the Wikipedia figure has unclear scope
+"home-market check, 20 Dec",6935,Yamakasi,2001,revenue,blank,Box Office Mojo + Wikipedia,home market (France) missing in BOM; only Wikipedia gives a worldwide figure
+"home-market check, 20 Dec",988402,Humanist Vampire Seeking Consenting Suicidal Person,2023,revenue,blank,Box Office Mojo + Wikipedia,home market (Quebec/Canada) missing in BOM; Wikipedia repeats the BOM total
+"home-market check, 20 Dec",914206,The Beast,2024,revenue,blank,Box Office Mojo + Wikipedia,home market (France) missing in BOM; the Wikipedia figure has unclear scope
+"home-market check, 20 Dec",375742,The Lure,2015,revenue,blank,Box Office Mojo + Wikipedia,home market (Poland) missing in BOM; Wikipedia gives admissions only
+"home-market check, 20 Dec",348672,About Endlessness,2019,revenue,blank,Box Office Mojo + Wikipedia,home market (Sweden) missing in BOM; no second source
+"home-market check, 20 Dec",76349,1911,2011,revenue,blank,Box Office Mojo,home market (China) missing in BOM; no second source
+"home-market check, 20 Dec",1020896,Handling the Undead,2024,revenue,replace,Box Office Mojo + Wikipedia,"data held a partial gross; BOM worldwide includes Norway, Wikipedia agrees within 25%"
+"home-market check, 20 Dec",1029880,Nightwatch: Demons Are Forever,2023,revenue,blank,Box Office Mojo,home market (Denmark) missing in BOM; no second source
+"home-market check, 20 Dec",334924,The Treasure,2015,revenue,blank,Box Office Mojo,home market (Romania) missing in BOM; no second source
+"home-market check, 20 Dec",129850,The Bullet Vanishes,2012,revenue,blank,Box Office Mojo,home market (mainland China) missing in BOM; no second source
+"home-market check, 20 Dec",216457,Jealousy,2013,revenue,blank,Box Office Mojo,home market (France) missing in BOM; no second source
+"home-market check, 20 Dec",618326,Sisters in Arms,2019,revenue,blank,Box Office Mojo + Wikipedia,home market (France) could not be verified in BOM; no second source
+"home-market check, 20 Dec",995746,Rosalie,2024,revenue,replace,Box Office Mojo + Wikipedia,data held a partial gross; BOM worldwide (first release France) and Wikipedia agree
